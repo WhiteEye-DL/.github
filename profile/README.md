@@ -4,11 +4,11 @@
 
 <br/>
 
-![iM Digital Banker Academy](https://img.shields.io/badge/iM%20Digital%20Banker%20Academy-%EB%94%A5%EB%9F%AC%EB%8B%9D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-14273F?style=flat-square) ![상태](https://img.shields.io/badge/%EC%83%81%ED%83%9C-%EA%B8%B0%ED%9A%8D%20%EC%A4%91-A3C43F?style=flat-square) ![기간](https://img.shields.io/badge/%EA%B8%B0%EA%B0%84-%EC%B2%AB%20%ED%9A%8C%EC%9D%98%EC%97%90%EC%84%9C%20%ED%99%95%EC%A0%95-555555?style=flat-square)
+![iM Digital Banker Academy](https://img.shields.io/badge/iM%20Digital%20Banker%20Academy-%EB%94%A5%EB%9F%AC%EB%8B%9D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-0A0A0A?style=flat-square) ![상태](https://img.shields.io/badge/%EC%83%81%ED%83%9C-%EA%B8%B0%ED%9A%8D%20%EC%A4%91-A3C43F?style=flat-square) ![기간](https://img.shields.io/badge/%EA%B8%B0%EA%B0%84-%EC%B2%AB%20%ED%9A%8C%EC%9D%98%EC%97%90%EC%84%9C%20%ED%99%95%EC%A0%95-6B6B6B?style=flat-square)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![PyG](https://img.shields.io/badge/PyTorch%20Geometric-3C2179?style=flat-square&logo=pyg&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square) ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Cytoscape.js](https://img.shields.io/badge/Cytoscape.js-F7DF1E?style=flat-square)
 
-[![프로젝트 안내](https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%95%88%EB%82%B4-%ED%95%9C%20%EC%9E%A5%EC%9C%BC%EB%A1%9C%20%EB%B3%B4%EA%B8%B0-B5D24A?style=flat-square)](https://whiteeye-dl.github.io/)
+[![프로젝트 안내](https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%95%88%EB%82%B4-%ED%95%9C%20%EC%9E%A5%EC%9C%BC%EB%A1%9C%20%EB%B3%B4%EA%B8%B0-0A0A0A?style=flat-square)](https://whiteeye-dl.github.io/)
 
 </div>
 
