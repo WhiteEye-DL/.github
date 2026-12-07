@@ -4,7 +4,7 @@
 
 <br/>
 
-![iM Digital Banker Academy](https://img.shields.io/badge/iM%20Digital%20Banker%20Academy-%EB%94%A5%EB%9F%AC%EB%8B%9D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-0A0A0A?style=flat-square) ![상태](https://img.shields.io/badge/%EC%83%81%ED%83%9C-%EA%B8%B0%ED%9A%8D%20%EC%A4%91-FF5A4E?style=flat-square) ![기간](https://img.shields.io/badge/%EA%B8%B0%EA%B0%84-%EC%B2%AB%20%ED%9A%8C%EC%9D%98%EC%97%90%EC%84%9C%20%ED%99%95%EC%A0%95-6B6B6B?style=flat-square)
+![iM Digital Banker Academy](https://img.shields.io/badge/iM%20Digital%20Banker%20Academy-%EB%94%A5%EB%9F%AC%EB%8B%9D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-0A0A0A?style=flat-square) ![상태](https://img.shields.io/badge/%EC%83%81%ED%83%9C-%EA%B8%B0%ED%9A%8D%20%EC%A4%91-FF5A4E?style=flat-square) ![기간](https://img.shields.io/badge/%EA%B8%B0%EA%B0%84-2026.12.08%20~%2012.18-0A0A0A?style=flat-square)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![PyG](https://img.shields.io/badge/PyTorch%20Geometric-3C2179?style=flat-square&logo=pyg&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square) ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Cytoscape.js](https://img.shields.io/badge/Cytoscape.js-F7DF1E?style=flat-square)
 
@@ -25,6 +25,7 @@
 
 | | |
 |---|---|
+| 📅 **기간** | 2026.12.8(화) ~ 12.18(금) · 평일 9일 · 12/18 최종 발표 |
 | 📌 **주제** | 시계열 그래프 딥러닝 기반 이상금융거래 탐지 및 심사 최적화 AI |
 | 🏦 **대상 업무** | 자금세탁방지(AML) 의심거래 탐지 · 조사 보조 |
 | 📊 **데이터** | IBM AMLworld HI-Small (합성 거래 약 508만 건, 자금세탁 라벨 약 0.1%) |
@@ -52,6 +53,16 @@ flowchart LR
 | 4 | Temporal GNN *(심화)* | 시간 정보의 추가 가치 |
 
 > GNN이 기준선보다 낫지 않으면 그대로 솔직하게 보고합니다. 범죄 여부 확정이나 실제 거래 차단은 범위가 아니에요.
+
+## 🗓️ 일정
+
+| 기간 | 단계 | 제출 |
+|---|---|---|
+| 12/8 ~ 12/9 | 0. 준비 — 주제 · 역할 · 기획서 | 🚨 12/9 18:00 기획서 |
+| 12/10 | 1. 데이터 검증 | |
+| 12/11 ~ 12/14 | 2. 기준선 확립 | 12/14 데이터 명세서 |
+| 12/14 ~ 12/15 | 3. 딥러닝 비교 · 4. 서비스 통합 | 🚨 12/15 09:00 보고서 · PPT 초안 |
+| 12/16 ~ 12/18 | 5. 최종 검증 · 발표 | 🚨 12/18 09:00 최종본 · 13:00 발표 · 22:00 전체 파일 |
 
 ## 🗂️ 저장소
 
