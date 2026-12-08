@@ -36,12 +36,14 @@ AI · BE · FE 세 저장소 모두 같은 규칙을 씁니다.
 | 내용 | 무엇을 했는지 한글로 짧게 | `대기열 상위 K건 API` |
 
 ```text
-[feat/seongjin] 대기열 상위 K건 API
+[feat/seongjin] DL-12 대기열 상위 K건 API
 [fix/seongjin] 위험 점수 비었을 때 500 오류
 [exp/seongjin] EXP-12 GraphSAGE 이웃 샘플링 [10,5]
 [docs/seongjin] GitHub 컨벤션 정리
 ```
 
+- 할 일 카드가 있으면 카드 번호(`DL-`), 실험이면 실험 번호(`EXP-`)를 내용 앞에 붙여요.
+- 노션 할 일 카드의 「이슈·PR」 칸에 PR 링크를 넣어요.
 - 본문은 PR 템플릿(무엇을·왜 / 어떻게 확인 / 한계 / 관련 이슈)을 채워요.
 - 이슈가 있으면 `closes #번호`로 연결.
 - 실험 PR은 브랜치 · PR 제목 · 슬랙에 **같은 EXP 번호**.
