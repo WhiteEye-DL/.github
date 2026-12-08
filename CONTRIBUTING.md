@@ -38,13 +38,12 @@ docs/seongjin/readme-setup
 ## 2. 흐름
 
 ```text
-dev  ←  feat/이름/내용 · fix/… · exp/…   (작업은 늘 dev에서 따서 dev로)
-main ←  dev                              (발표 전 등 안정된 시점에만)
+main ←  feat/이름/내용 · fix/… · exp/…   (작업은 늘 main에서 따서 main으로)
 ```
 
-- 기본 브랜치는 **`dev`**. `main` · `dev`에 직접 push 하지 않아요.
-- `main` · `dev` 머지는 **리뷰 승인 1명** 필요.
-- 작업 시작 전 `git pull origin dev`, PR 올리기 전에도 한 번 더.
+- 브랜치는 **`main` 하나**만 둬요. `main`에 직접 push 하지 않아요.
+- `main` 머지는 PR로, **리뷰 승인 1명** 필요.
+- 작업 시작 전 `git pull origin main`, PR 올리기 전에도 한 번 더.
 
 ## 3. 커밋 메시지
 
