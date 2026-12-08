@@ -20,7 +20,7 @@ AI · BE · FE 세 저장소 모두 같은 규칙을 씁니다.
 ## 2. PR 제목
 
 ```text
-<종류>/<이름>/<내용>
+[<종류>/<이름>] <내용>
 ```
 
 | 자리 | 쓰는 법 | 예 |
@@ -30,10 +30,10 @@ AI · BE · FE 세 저장소 모두 같은 규칙을 씁니다.
 | 내용 | 무엇을 했는지 한글로 짧게 | `대기열 상위 K건 API` |
 
 ```text
-feat/seongjin/대기열 상위 K건 API
-fix/seongjin/위험 점수 비었을 때 500 오류
-exp/seongjin/EXP-12 GraphSAGE 이웃 샘플링 [10,5]
-docs/seongjin/GitHub 컨벤션 정리
+[feat/seongjin] 대기열 상위 K건 API
+[fix/seongjin] 위험 점수 비었을 때 500 오류
+[exp/seongjin] EXP-12 GraphSAGE 이웃 샘플링 [10,5]
+[docs/seongjin] GitHub 컨벤션 정리
 ```
 
 - 본문은 PR 템플릿(무엇을·왜 / 어떻게 확인 / 한계 / 관련 이슈)을 채워요.
