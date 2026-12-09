@@ -101,7 +101,7 @@ flowchart LR
       <a href="https://github.com/FAITRUEE"><img src="https://avatars.githubusercontent.com/u/165881199?s=160" width="76" height="76" alt="이성진 GitHub 프로필 사진"></a><br>
       <strong><a href="https://github.com/FAITRUEE">이성진</a></strong><br>
       <sub>@FAITRUEE</sub><br>
-      <sub>백엔드 · 운영</sub>
+      <sub>풀스택 · 운영</sub>
     </td>
     <td align="center" valign="top">
       <a href="https://github.com/snowlime"><img src="https://avatars.githubusercontent.com/u/284246849?s=160" width="76" height="76" alt="김성진 GitHub 프로필 사진"></a><br>
