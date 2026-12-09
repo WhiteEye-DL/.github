@@ -4,11 +4,11 @@
 
 <br/>
 
-![iM Digital Banker Academy](https://img.shields.io/badge/iM%20Digital%20Banker%20Academy-%EB%94%A5%EB%9F%AC%EB%8B%9D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-0A0A0A?style=flat-square) ![상태](https://img.shields.io/badge/%EC%83%81%ED%83%9C-%EA%B8%B0%ED%9A%8D%20%EC%A4%91-FF5A4E?style=flat-square) ![기간](https://img.shields.io/badge/%EA%B8%B0%EA%B0%84-2026.12.08%20~%2012.18-0A0A0A?style=flat-square)
+![iM Digital Banker Academy](https://img.shields.io/badge/iM%20Digital%20Banker%20Academy-%EB%94%A5%EB%9F%AC%EB%8B%9D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-0A0A0A?style=flat-square) ![상태](https://img.shields.io/badge/%EC%83%81%ED%83%9C-%EA%B0%9C%EB%B0%9C%20%EC%A4%91-FF5A4E?style=flat-square) ![기간](https://img.shields.io/badge/%EA%B8%B0%EA%B0%84-2026.12.08%20~%2012.18-0A0A0A?style=flat-square)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![PyG](https://img.shields.io/badge/PyTorch%20Geometric-3C2179?style=flat-square&logo=pyg&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square) ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Cytoscape.js](https://img.shields.io/badge/Cytoscape.js-F7DF1E?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![PyG](https://img.shields.io/badge/PyTorch%20Geometric-3C2179?style=flat-square&logo=pyg&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square) ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![React](https://img.shields.io/badge/React%20%2B%20TypeScript-0A0A0A?style=flat-square&logo=react&logoColor=white)
 
-[![프로젝트 안내](https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%95%88%EB%82%B4-%ED%95%9C%20%EC%9E%A5%EC%9C%BC%EB%A1%9C%20%EB%B3%B4%EA%B8%B0-0A0A0A?style=flat-square)](https://whiteeye-dl.github.io/) [![모니터링 화면](https://img.shields.io/badge/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81%20%ED%99%94%EB%A9%B4-%EC%97%B4%EA%B8%B0-FF5A4E?style=flat-square)](https://whiteeye-six.vercel.app/)
+[![프로젝트 안내](https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%95%88%EB%82%B4-%ED%95%9C%20%EC%9E%A5%EC%9C%BC%EB%A1%9C%20%EB%B3%B4%EA%B8%B0-0A0A0A?style=flat-square)](https://whiteeye-dl.github.io/) [![가짜 데이터 모니터링 시안](https://img.shields.io/badge/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81%20%EC%8B%9C%EC%95%88-%EA%B0%80%EC%A7%9C%20%EB%8D%B0%EC%9D%B4%ED%84%B0-FF5A4E?style=flat-square)](https://whiteeye-six.vercel.app/)
 
 </div>
 
@@ -17,42 +17,45 @@
 ## 🐦‍⬛ WhiteEye(백안)는
 
 **흰 눈(백안)을 뜬 까마귀**예요. 까마귀는 영리하고, 무리 속에서 이상한 움직임을 가장 먼저 알아채요.
-저희는 계좌 사이의 돈 흐름을 **그래프**로 보고, 시간에 따라 바뀌는 관계를 학습해 **자금세탁 의심거래를 먼저 골라 주는 모델**을 만듭니다. 금융기관 담당자가 **같은 건수를 검토하더라도 더 많은 이상거래를 찾게** 돕는 게 목표예요.
+계좌 간 거래 관계와 시간 정보를 활용해 **먼저 검토할 의심거래**를 고르는 모델을 비교합니다. 담당자가 관련 거래를 살펴보고 의견과 사유를 남기는 검토 흐름도 구현합니다.
 
-> **핵심 질문** — 같은 수의 거래를 검토할 때, 그래프 딥러닝은 그래프 통계를 포함한 기존 머신러닝보다 더 많은 자금세탁 거래를 찾아낼 수 있을까?
+> **핵심 질문** — 같은 수의 거래를 검토할 때, 계좌 관계와 거래 이력을 활용하면 더 많은 자금세탁 라벨 거래를 찾을 수 있을까?
 
 ## 🎯 프로젝트
 
 | | |
 |---|---|
 | 📅 **기간** | 2026.12.8(화) ~ 12.18(금) · 평일 9일 · 12/18 최종 발표 |
-| 📌 **주제** | 시계열 그래프 딥러닝 기반 이상금융거래 탐지 및 심사 최적화 AI |
+| 📌 **주제** | 계좌 간 관계와 시간 정보를 반영한 이상금융거래 탐지 및 심사 지원 |
 | 🏦 **대상 업무** | 자금세탁방지(AML) 의심거래 탐지 · 조사 보조 |
 | 📊 **데이터** | IBM AMLworld HI-Small (합성 거래 약 508만 건, 자금세탁 라벨 약 0.1%) |
-| 🧠 **기술** | 그래프 신경망(GNN) · 시간 정보 학습 · 설명 가능한 AI |
+| 🧠 **기술** | LightGBM · 정형 및 그래프 딥러닝 · FastAPI · Kafka · React + TypeScript |
 | 📏 **성과 지표** | 정확도가 아니라 **PR-AUC · Recall@K** — 상위 K건 검토에서 몇 건을 잡았나 |
 | 🎁 **산출물** | 재현 가능한 학습 코드 · 비교 실험 보고서 · 심사 대시보드 |
 
 ```mermaid
 flowchart LR
-  A["💳 거래 데이터<br/>송수신 계좌 · 금액 · 시점"] --> B["🕸️ 그래프 학습<br/>계좌 = 노드 · 거래 = 간선"]
-  B --> C["🎯 위험도 산출<br/>거래별 점수 · 근거 거래"]
-  C --> D["🧑‍💼 심사 지원<br/>우선순위 · 담당자 판단"]
+  A["합성 거래 데이터"] --> B["모델 비교<br/>거래 · 이력 · 관계 정보"]
+  B --> C["사전 계산한 거래별 위험점수"]
+  C --> D["Kafka 과거 거래 재생"]
+  D --> E["상위 K건 검토<br/>관련 거래 · 담당자 의견"]
 ```
+
+## 현재 개발 상태
+
+- **AI**는 공통 데이터 처리와 평가 환경을 작업 중입니다.
+- **BE**는 과거 거래 재생, Kafka·Compose, 검토 목록·관련 거래 API와 담당자 의견 저장을 구현했습니다.
+- **FE**는 가짜 데이터로 동작하는 화면 시안을 배포했고 BE API 연결을 준비 중입니다.
 
 ## 🧪 비교 실험
 
-딥러닝이 정말 필요한지, 기준선부터 한 칸씩 올라가며 확인해요.
+| 모델 후보 | 확인하는 것 |
+| --- | --- |
+| LightGBM | 거래 정보에 이력과 관계 정보를 추가했을 때의 효과 |
+| MLP · Residual MLP | 정형 딥러닝 후보 비교 |
+| MEGA-PNA-lite 등 그래프 딥러닝 후보 | 거래 방향과 계좌 관계를 모델에 반영했을 때의 효과 |
 
-| 단계 | 모델 | 확인하는 것 |
-|:---:|---|---|
-| 0 | 규칙 기반 | 기본 기준선 |
-| 1 | LightGBM · MLP | 정형 ML · 일반 DL 기준선 |
-| 2 | **LightGBM + 그래프 통계** | 꼭 이겨야 하는 강한 기준선 |
-| 3 | GraphSAGE · GAT | 관계 정보의 추가 가치 |
-| 4 | Temporal GNN *(심화)* | 시간 정보의 추가 가치 |
-
-> GNN이 기준선보다 낫지 않으면 그대로 솔직하게 보고합니다. 범죄 여부 확정이나 실제 거래 차단은 범위가 아니에요.
+최종 모델은 검증 결과로 고릅니다. 시연은 IBM AMLworld 합성 거래를 재생하며, 최종 판단은 담당자가 합니다.
 
 ## 🗓️ 일정
 
@@ -69,21 +72,45 @@ flowchart LR
 | | 저장소 | 하는 일 |
 |:---:|---|---|
 | 🧪 | [**WhiteEye-DL_AI**](https://github.com/WhiteEye-DL/WhiteEye-DL_AI) | 데이터 검증 · 그래프 구축 · ML/GNN 비교 실험 |
-| ⚙️ | [**WhiteEye-DL_BE**](https://github.com/WhiteEye-DL/WhiteEye-DL_BE) | 거래별 위험점수 · 심사 큐 API |
-| 🎨 | [**WhiteEye-DL_FE**](https://github.com/WhiteEye-DL/WhiteEye-DL_FE) | 의심거래 검토 대시보드 · 관계망 화면 |
+| ⚙️ | [**WhiteEye-DL_BE**](https://github.com/WhiteEye-DL/WhiteEye-DL_BE) | Kafka 과거 거래 재생 · 검토 목록 · 관련 거래 · 의견 API |
+| 🎨 | [**WhiteEye-DL_FE**](https://github.com/WhiteEye-DL/WhiteEye-DL_FE) | React 모니터링 시안 · 오늘 검토 · 2D 관계망 |
 
 ## 👥 팀 WhiteEye
 
-| 역할 | 맡는 일 |
-|---|---|
-| 🗃️ 데이터 엔지니어링 | 데이터 확보 · EDA · 시간순 분할 · 그래프 구축 · 공통 스키마 |
-| 📐 기준 모델 · 평가 | 규칙 · LightGBM · 그래프 통계 ML, 평가 코드, 누수 검증 |
-| 🕸️ GNN 모델 | GraphSAGE · GAT 간선 분류, 샘플링 · 학습 최적화 |
-| ⏱️ 시간 모델 · 심화 | 시간 특성 · Temporal GNN, 일반화 · 조기 탐지 |
-| 🖥️ 서비스 · 통합 | 심사 큐 · API · 관계망 UI · 통합 시연 |
-| 🔍 XAI · 업무 효율 | 근거 추출 · 충실도 평가, Recall@K · 심사 비용 분석 |
-
-> 팀원 소개는 첫 회의에서 역할이 정해지면 채워요.
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/BigskyYang"><img src="https://avatars.githubusercontent.com/u/221086209?s=160" width="76" height="76" alt="양대천 GitHub 프로필 사진"></a><br>
+      <strong><a href="https://github.com/BigskyYang">양대천</a></strong><br>
+      <sub>@BigskyYang</sub><br>
+      <sub>PM · 공통 평가</sub>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/gansoochi300"><img src="https://avatars.githubusercontent.com/u/352260984?s=160" width="76" height="76" alt="이재혁 GitHub 프로필 사진"></a><br>
+      <strong><a href="https://github.com/gansoochi300">이재혁</a></strong><br>
+      <sub>@gansoochi300</sub><br>
+      <sub>데이터 · 금융 분석</sub>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/JongMoon7"><img src="https://avatars.githubusercontent.com/u/107396365?s=160" width="76" height="76" alt="전종문 GitHub 프로필 사진"></a><br>
+      <strong><a href="https://github.com/JongMoon7">전종문</a></strong><br>
+      <sub>@JongMoon7</sub><br>
+      <sub>그래프 딥러닝</sub>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/FAITRUEE"><img src="https://avatars.githubusercontent.com/u/165881199?s=160" width="76" height="76" alt="이성진 GitHub 프로필 사진"></a><br>
+      <strong><a href="https://github.com/FAITRUEE">이성진</a></strong><br>
+      <sub>@FAITRUEE</sub><br>
+      <sub>백엔드 · 운영</sub>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://github.com/snowlime"><img src="https://avatars.githubusercontent.com/u/284246849?s=160" width="76" height="76" alt="김성진 GitHub 프로필 사진"></a><br>
+      <strong><a href="https://github.com/snowlime">김성진</a></strong><br>
+      <sub>@snowlime</sub><br>
+      <sub>프론트엔드 · 심사 UX</sub>
+    </td>
+  </tr>
+</table>
 
 ## 🔁 일하는 방식
 
