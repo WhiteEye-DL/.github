@@ -8,7 +8,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![PyG](https://img.shields.io/badge/PyTorch%20Geometric-3C2179?style=flat-square&logo=pyg&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square) ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![React](https://img.shields.io/badge/React%20%2B%20TypeScript-0A0A0A?style=flat-square&logo=react&logoColor=white)
 
-[![프로젝트 안내](https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%95%88%EB%82%B4-%ED%95%9C%20%EC%9E%A5%EC%9C%BC%EB%A1%9C%20%EB%B3%B4%EA%B8%B0-0A0A0A?style=flat-square)](https://whiteeye-dl.github.io/) [![가짜 데이터 모니터링 시안](https://img.shields.io/badge/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81%20%EC%8B%9C%EC%95%88-%EA%B0%80%EC%A7%9C%20%EB%8D%B0%EC%9D%B4%ED%84%B0-FF5A4E?style=flat-square)](https://whiteeye-six.vercel.app/)
+[![프로젝트 안내](https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%95%88%EB%82%B4-%ED%95%9C%20%EC%9E%A5%EC%9C%BC%EB%A1%9C%20%EB%B3%B4%EA%B8%B0-0A0A0A?style=flat-square)](https://whiteeye-dl.github.io/) [![예시 데이터 기반 모니터링 시안](https://img.shields.io/badge/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81%20%EC%8B%9C%EC%95%88-%EC%98%88%EC%8B%9C%20%EB%8D%B0%EC%9D%B4%ED%84%B0-FF5A4E?style=flat-square)](https://whiteeye-six.vercel.app/)
 
 </div>
 
@@ -19,7 +19,7 @@
 **흰 눈(백안)을 뜬 까마귀**예요. 까마귀는 영리하고, 무리 속에서 이상한 움직임을 가장 먼저 알아채요.
 계좌 간 거래 관계와 시간 정보를 활용해 **먼저 검토할 의심거래**를 고르는 모델을 비교합니다. 담당자가 관련 거래를 살펴보고 의견과 사유를 남기는 검토 흐름도 구현합니다.
 
-> **핵심 질문** — 같은 수의 거래를 검토할 때, 계좌 관계와 거래 이력을 활용하면 더 많은 자금세탁 라벨 거래를 찾을 수 있을까?
+> **핵심 질문** — 같은 일별 검토 건수에서 계좌 관계와 거래 이력을 활용하면 더 많은 자금세탁 라벨 거래를 찾을 수 있을까?
 
 ## 🎯 프로젝트
 
@@ -30,7 +30,7 @@
 | 🏦 **대상 업무** | 자금세탁방지(AML) 의심거래 탐지 · 조사 보조 |
 | 📊 **데이터** | IBM AMLworld HI-Small (합성 거래 약 508만 건, 자금세탁 라벨 약 0.1%) |
 | 🧠 **기술** | LightGBM · 정형 및 그래프 딥러닝 · FastAPI · Kafka · React + TypeScript |
-| 📏 **성과 지표** | 정확도가 아니라 **PR-AUC · Recall@K** — 상위 K건 검토에서 몇 건을 잡았나 |
+| 📏 **성과 지표** | **평균 정밀도(AP) · 일별 Recall@K** |
 | 🎁 **산출물** | 재현 가능한 학습 코드 · 비교 실험 보고서 · 심사 대시보드 |
 
 ```mermaid
@@ -43,9 +43,9 @@ flowchart LR
 
 ## 현재 개발 상태
 
-- **AI**는 공통 데이터 처리와 평가 환경을 작업 중입니다.
+- **AI**는 공통 데이터 처리와 평가 환경을 개발 중입니다.
 - **BE**는 과거 거래 재생, Kafka·Compose, 검토 목록·관련 거래 API와 담당자 의견 저장을 구현했습니다.
-- **FE**는 가짜 데이터로 동작하는 화면 시안을 배포했고 BE API 연결을 준비 중입니다.
+- **FE**는 예시 데이터 기반 모니터링 시안을 배포했고 BE API 연동을 준비 중입니다.
 
 ## 🧪 비교 실험
 
@@ -55,7 +55,7 @@ flowchart LR
 | MLP · Residual MLP | 정형 딥러닝 후보 비교 |
 | MEGA-PNA-lite 등 그래프 딥러닝 후보 | 거래 방향과 계좌 관계를 모델에 반영했을 때의 효과 |
 
-최종 모델은 검증 결과로 고릅니다. 시연은 IBM AMLworld 합성 거래를 재생하며, 최종 판단은 담당자가 합니다.
+최종 모델은 공통 검증 결과로 선정합니다. 과거 거래 재생 시연은 IBM AMLworld의 합성 거래에 사전 계산한 점수를 연결하는 구조입니다. 현재 배포된 화면은 예시 데이터로 동작하며, 최종 판단은 담당자가 합니다.
 
 ## 🗓️ 일정
 
@@ -73,7 +73,7 @@ flowchart LR
 |:---:|---|---|
 | 🧪 | [**WhiteEye-DL_AI**](https://github.com/WhiteEye-DL/WhiteEye-DL_AI) | 데이터 검증 · 그래프 구축 · ML/GNN 비교 실험 |
 | ⚙️ | [**WhiteEye-DL_BE**](https://github.com/WhiteEye-DL/WhiteEye-DL_BE) | Kafka 과거 거래 재생 · 검토 목록 · 관련 거래 · 의견 API |
-| 🎨 | [**WhiteEye-DL_FE**](https://github.com/WhiteEye-DL/WhiteEye-DL_FE) | React 모니터링 시안 · 오늘 검토 · 2D 관계망 |
+| 🎨 | [**WhiteEye-DL_FE**](https://github.com/WhiteEye-DL/WhiteEye-DL_FE) | React·TypeScript 모니터링 시안 · 오늘 검토 · 2D 관계망 |
 
 ## 👥 팀 WhiteEye
 
